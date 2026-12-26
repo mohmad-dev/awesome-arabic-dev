@@ -17,6 +17,7 @@ That is it. No build, no tests to run locally.
 
 ## Rules / القواعد
 
+- Contributors from anywhere in the world are welcome; the resource itself must serve **Arabic-speaking developers** or Arabic-first software.
 - Real, working link. No dead or paywalled-only links. / رابط حقيقي شغال.
 - One resource per PR, so review stays fast. / مورد واحد في كل PR.
 - Short, factual description. No marketing copy. / وصف قصير وحقيقي، من غير تسويق.

@@ -1,4 +1,4 @@
-# Awesome Arabic Dev [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Arabic Dev [![CI](https://github.com/mohmad-dev/awesome-arabic-dev/actions/workflows/ci.yml/badge.svg)](https://github.com/mohmad-dev/awesome-arabic-dev/actions/workflows/ci.yml)
 
 > A curated list of tools, libraries, fonts, APIs and communities for building Arabic-first software — RTL, Arabic text, Laravel, Next.js, and Egypt / Saudi / Gulf integrations.
 >
