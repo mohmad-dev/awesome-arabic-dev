@@ -68,6 +68,7 @@ Contributors from anywhere in the world are welcome. The one condition: every li
 | [ar-faker](https://github.com/mohmad-dev/ar-faker) | Arabic fake data for tests and seeds | JavaScript |
 | [moment-hijri](https://github.com/xsoh/moment-hijri) | Hijri calendar plugin for Moment.js | JavaScript |
 | [Quran.com API](https://quran.com/developers) | Free REST API for Quranic text, translations and audio | API |
+| [Aladhan API](https://aladhan.com/prayer-times-api) | Free prayer-times, Hijri calendar and Qibla API, no key required | API |
 
 ## Fonts & Typography
 
@@ -88,6 +89,7 @@ Contributors from anywhere in the world are welcome. The one condition: every li
 |---|---|
 | [Paymob](https://paymob.com/) | Egyptian payment gateway: cards, wallets, installments |
 | [Fawry](https://www.fawry.com/) | Egypt payments network: cash, cards, wallets |
+| [Kashier](https://developers.kashier.io/docs/api-reference) | Egyptian payment gateway: cards, wallets, payment links, payouts (developer API reference) |
 | [laravel-egypt-pay](https://github.com/mohmad-dev/laravel-egypt-pay) | Laravel helpers for Egyptian gateways |
 | [egypt-id-js](https://github.com/mohmad-dev/egypt-id-js) | Egyptian national ID parsing/validation |
 
@@ -107,6 +109,8 @@ Contributors from anywhere in the world are welcome. The one condition: every li
 | [CAMeL Tools](https://github.com/CAMeL-Lab/camel_tools) | Arabic NLP suite from NYU Abu Dhabi |
 | [PyArabic](https://pypi.org/project/PyArabic/) | Arabic text basics for Python |
 | [Mishkal](https://tahadz.com/mishkal) | Diacritization |
+| [Farasa](https://alt.qcri.org/farasa/) | QCRI Arabic toolkit: segmentation, lemmatization, POS tagging, NER, diacritization (REST API; check terms for commercial use) |
+| [AraBERT](https://github.com/aub-mind/arabert) | Pre-trained Arabic transformers (AraBERT, AraGPT2, AraELECTRA) from AUB |
 
 ## Communities & Learning
 
@@ -127,7 +131,7 @@ Contributors from anywhere in the world are welcome. The one condition: every li
 
 ## Contributing
 
-One line is enough. See [CONTRIBUTING.md](CONTRIBUTING.md). / سطر واحد يكفي، شوف [CONTRIBUTING.md](CONTRIBUTING.md).
+One line is enough. Before opening a PR, run `node scripts/validate.mjs` — it checks the table of contents against the headings, requires an https link in every table row, and rejects duplicate entries within a section (no dependencies, Node 20+). See [CONTRIBUTING.md](CONTRIBUTING.md). / سطر واحد يكفي، شوف [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
