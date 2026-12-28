@@ -1,5 +1,7 @@
 # Awesome Arabic Dev [![CI](https://github.com/mohmad-dev/awesome-arabic-dev/actions/workflows/ci.yml/badge.svg)](https://github.com/mohmad-dev/awesome-arabic-dev/actions/workflows/ci.yml)
 
+English | [العربية](README.ar.md)
+
 > A curated list of tools, libraries, fonts, APIs and communities for building Arabic-first software — RTL, Arabic text, Laravel, Next.js, and Egypt / Saudi / Gulf integrations.
 >
 > قائمة منتقاة بأدوات ومكتبات وخطوط وواجهات برمجية ومجتمعات لبناء برمجيات عربية أولًا — اتجاه RTL، معالجة النص العربي، Laravel وNext.js، وتكاملات مصر والسعودية والخليج.
