@@ -121,6 +121,7 @@ Contributors from anywhere in the world are welcome. The one condition: every li
 | [Mishkal](https://tahadz.com/mishkal) | Diacritization |
 | [Farasa](https://alt.qcri.org/farasa/) | QCRI Arabic toolkit: segmentation, lemmatization, POS tagging, NER, diacritization (REST API; check terms for commercial use) |
 | [AraBERT](https://github.com/aub-mind/arabert) | Pre-trained Arabic transformers (AraBERT, AraGPT2, AraELECTRA) from AUB |
+| [Tesseract OCR](https://tesseract-ocr.github.io/tessdoc/Data-Files-in-different-versions.html) | Free offline OCR for printed Arabic with the `ara` model. Check accuracy on your own scans. |
 
 ## Communities & Learning
 
