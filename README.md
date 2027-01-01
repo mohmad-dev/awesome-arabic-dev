@@ -48,6 +48,7 @@ Contributors from anywhere in the world are welcome. The one condition: every li
 | [@mohmad-dev/arabic-amount-words-js](https://www.npmjs.com/package/@mohmad-dev/arabic-amount-words-js) | Tafqeet: amounts in Arabic words for invoices/cheques | TypeScript |
 | [arabify-js](https://github.com/mohmad-dev/arabify-js) | Arabic text utilities for JS | JavaScript |
 | [arabic-slugify-cli](https://github.com/mohmad-dev/arabic-slugify-cli) | CLI for Arabic URL slugs | JavaScript |
+| [Faker](https://faker.readthedocs.io/en/latest/locales.html) | Seed Arabic test fixtures with names and sample text (`ar_AA`) or names and addresses (`ar_DZ`) | Python |
 | [HijriDate](https://github.com/dralshehri/hijridate) | Umm al-Qura Hijri–Gregorian date conversion and Arabic date formatting | Python |
 | [PyArabic](https://pypi.org/project/PyArabic/) | Basic Arabic text manipulation | Python |
 | [Mishkal](https://tahadz.com/mishkal) | Arabic text vocalization / diacritization | Web |
